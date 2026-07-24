@@ -43,7 +43,6 @@ function App() {
   return (
     <>
       <main>
-        <h1>Rick and Morty Memory Game</h1>
         <Header score={score} bestScore={bestScore} />
         <CardGrid cards={cards} handleCardClick={handleCardClick} />
       </main>
